@@ -6,5 +6,5 @@ public class AppConstants {
 		throw new IllegalStateException("Utility class");
 	}
 	
-	public static final String DB_SCHEMA = "crm";
+	public static final String DB_SCHEMA = "auth";
 }

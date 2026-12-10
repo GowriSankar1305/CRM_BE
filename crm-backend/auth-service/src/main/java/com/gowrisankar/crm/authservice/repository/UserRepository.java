@@ -6,6 +6,6 @@ import com.gowrisankar.crm.authservice.entity.CrmUserEntity;
 
 public interface UserRepository extends JpaRepository<CrmUserEntity, Long> {
 	
-	CrmUserEntity findByEmailId(String emailId);
+	CrmUserEntity findByEmail(String emailId);
 
 }
